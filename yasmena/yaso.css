@@ -1,0 +1,32 @@
+html{
+    background-color: rgb(58, 99, 71);
+    
+}
+video{
+    width: 60%;
+    display: block;
+    margin: auto;
+    border-radius: 20px;
+}
+h3{
+    border: solid 4px rgb(11, 52, 30);
+    width: 60%;
+    text-align: center;
+    color: bisque;
+    border-radius: 15px;
+    margin: auto;
+}
+p{
+    text-align: right;
+    color: rgb(144, 237, 206);
+}
+h1{
+    border: solid 4px darkgrey;
+    border-radius: 20px;
+    text-align: center;
+    color: aliceblue;
+}
+h4{
+    text-align: center;
+    color: rgb(144, 237, 206);
+}
